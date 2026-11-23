@@ -1,0 +1,4 @@
+interface:
+  display_name: "电子奖状"
+  short_description: "按获奖名单取已确认的会员形象，制作深蓝金色的个人奖状 PNG。"
+  default_prompt: "请用 $mingyuan-award-certificates-public，根据我提供的例会信息和已确认获奖名单制作电子奖状，使用会员资料库中或我附上的已选形象。"

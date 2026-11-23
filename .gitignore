@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.jpg
+*.jpeg
+*.webp
+*.png
+!assets/certificate-layout.png
+人物来源.json
